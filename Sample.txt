@@ -1,0 +1,2 @@
+this is a sample text file created using synchronous file operations in node.js.
+File data appended successfully.
